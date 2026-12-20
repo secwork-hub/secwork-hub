@@ -4,7 +4,7 @@ Open-source MCP servers, zero-dependency Python tooling, and agent infrastructur
 
 No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally, stays inspectable, and separates offline contracts from live probes.
 
-## Repositories
+## MCP Servers
 
 | Repository | What it does | Install / Runtime |
 | --- | --- | --- |
@@ -12,8 +12,18 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 | [openindex-mcp](https://github.com/secwork-hub/openindex-mcp) | Local Shodan-style SQLite FTS5 banner index & 11 MCP tools (CT, DoH, InternetDB, keyless Shodan facets) | Python 3.10+ stdlib only (0 deps) |
 | [web-check-mcp](https://github.com/secwork-hub/web-check-mcp) | Agent wrapper for [Lissy93/web-check](https://github.com/Lissy93/web-check) — 31 OSINT checks as 10 MCP tools + CLI | `pip install web-check-mcp` (0 deps) |
 | [deep-research-lane](https://github.com/secwork-hub/deep-research-lane) | Self-hosted agentic deep-research loop + MCP server (`deep_research`, `deep_research_health`) with SSRF gate, prompt-injection fence, and per-claim provenance | Python stdlib + optional `curl_cffi` / `mcp` |
+| [ard-kit](https://github.com/secwork-hub/ard-kit) | Local Agentic Resource Discovery (ARD) catalog builder, CLI, and stdio MCP server (search, inspect, trust verdict) | Python 3.10+ stdlib only (0 deps) |
+
+## Agent & Engineering Kits
+
+| Repository | What it does | Install / Runtime |
+| --- | --- | --- |
 | [anti-slop-kit](https://github.com/secwork-hub/anti-slop-kit) | Controlled-language writing skills & deterministic linters for technical prose (EN ASD-STE100, RU GOST R 58049, DE, ES, FR) | `pip install anti-slop-kit` |
+| [anti-slop-vision](https://github.com/secwork-hub/anti-slop-vision) | Prompt hygiene templates, visual-cliche lists, rubric acceptance, and DSG image checks | Docs + templates |
 | [poolprobe](https://github.com/secwork-hub/poolprobe) | Probe and classify OpenAI-compatible LLM model pools with five-guard pruning and terminal/JSON/HTML reports | `pip install poolprobe` (0 deps) |
+| [cfg-guard](https://github.com/secwork-hub/cfg-guard) | Guard config edits with `flock` + content-hash precondition and a Linux `inotify` witness | `pip install cfg-guard` |
+| [sms-verifier](https://github.com/secwork-hub/sms-verifier) | Mock-first SMS OTP verification lifecycle for authorized testing with local ledger & fail-closed price guard | `pip install sms-verifier` |
+| [ub-mode-kit](https://github.com/secwork-hub/ub-mode-kit) | Four agent skills + exit-code gate combining complexity, duplication, and mutation checks | Python CLI + skills |
 
 ## Links
 
