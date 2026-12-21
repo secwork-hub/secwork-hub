@@ -22,7 +22,6 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 | [anti-slop-vision](https://github.com/secwork-hub/anti-slop-vision) | Prompt hygiene templates, visual-cliche lists, rubric acceptance, and DSG image checks | Docs + templates |
 | [poolprobe](https://github.com/secwork-hub/poolprobe) | Probe and classify OpenAI-compatible LLM model pools with five-guard pruning and terminal/JSON/HTML reports | `pip install poolprobe` (0 deps) |
 | [cfg-guard](https://github.com/secwork-hub/cfg-guard) | Guard config edits with `flock` + content-hash precondition and a Linux `inotify` witness | `pip install cfg-guard` |
-| [sms-verifier](https://github.com/secwork-hub/sms-verifier) | Mock-first SMS OTP verification lifecycle for authorized testing with local ledger & fail-closed price guard | `pip install sms-verifier` |
 | [ub-mode-kit](https://github.com/secwork-hub/ub-mode-kit) | Four agent skills + exit-code gate combining complexity, duplication, and mutation checks | Python CLI + skills |
 
 ## Links
