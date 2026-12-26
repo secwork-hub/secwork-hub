@@ -18,6 +18,7 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 
 | Repository | What it does | Install / Runtime |
 | --- | --- | --- |
+| [tg-slopcheck-serverless](https://github.com/secwork-hub/tg-slopcheck-serverless) | Zero-dependency RU/EN AI-slop checker bot (inline mode + Mini App) for Telegram Serverless (`@tgcloud/cli`) | Live: [`@prfabr_slopcheck_bot`](https://t.me/prfabr_slopcheck_bot) |
 | [anti-slop-kit](https://github.com/secwork-hub/anti-slop-kit) | Controlled-language writing skills & deterministic linters for technical prose (EN ASD-STE100, RU GOST R 58049, DE, ES, FR) | `pip install anti-slop-kit` |
 | [anti-slop-vision](https://github.com/secwork-hub/anti-slop-vision) | Prompt hygiene templates, visual-cliche lists, rubric acceptance, and DSG image checks | Docs + templates |
 | [poolprobe](https://github.com/secwork-hub/poolprobe) | Probe and classify OpenAI-compatible LLM model pools with five-guard pruning and terminal/JSON/HTML reports | `pip install poolprobe` (0 deps) |
@@ -28,5 +29,6 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 
 - Portfolio: [ameobius-ai.gitlab.io](https://ameobius-ai.gitlab.io/)
 - Articles & Benchmarks: [dev.to/ameobius](https://dev.to/ameobius)
+- Live Bot (AI-Slop Checker): [@prfabr_slopcheck_bot](https://t.me/prfabr_slopcheck_bot)
 - Telegram (`producers | фабрика`): [@prfabr](https://t.me/prfabr)
 - Discord: [Join server](https://discord.gg/YHzBFuXsXe)
