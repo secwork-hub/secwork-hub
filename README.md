@@ -18,8 +18,8 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 
 | Repository | What it does | Install / Runtime |
 | --- | --- | --- |
-| [tg-slopcheck-serverless](https://github.com/secwork-hub/tg-slopcheck-serverless) | Zero-dependency RU/EN AI-slop checker bot v2 (Markdown/code-aware, 6 categories, rewrite tips, inline + Mini App) for Telegram Serverless (`@tgcloud/cli`) | Live: [`@prfabr_slopcheck_bot`](https://t.me/prfabr_slopcheck_bot) |
-| [audio-pack-qc](https://github.com/secwork-hub/audio-pack-qc) | Zero-dependency Rust CLI & GitHub Action (`v0.3.0`) for offline audio release pack QC (WAV BS.1770-4 LUFS, true peak, silence, stereo phase, JPEG/PNG covers, `--config`, `--summary-only`) | `cargo build --release` or `uses: secwork-hub/audio-pack-qc@v0.3.0` (0 deps) |
+| [tg-slopcheck-serverless](https://github.com/secwork-hub/tg-slopcheck-serverless) | Zero-dependency RU/EN AI-slop checker bot v2.1 (Markdown/code-aware, 6 categories, before/after compare mode, shareable score badge, Mini App) for Telegram Serverless (`@tgcloud/cli`) | Live: [`@prfabr_slopcheck_bot`](https://t.me/prfabr_slopcheck_bot) |
+| [audio-pack-qc](https://github.com/secwork-hub/audio-pack-qc) | Zero-dependency Rust CLI & GitHub Action (`v0.4.0`) for offline audio release pack QC (WAV BS.1770-4 LUFS, true peak, silence, stereo phase, JPEG/PNG covers, `--config`, `--format github`, `--format html`) | `cargo build --release` or `uses: secwork-hub/audio-pack-qc@v0.4.0` (0 deps) |
 | [anti-slop-kit](https://github.com/secwork-hub/anti-slop-kit) | Controlled-language writing skills & deterministic linters for technical prose (EN ASD-STE100, RU GOST R 58049, DE, ES, FR) | `pip install anti-slop-kit` |
 | [anti-slop-vision](https://github.com/secwork-hub/anti-slop-vision) | Prompt hygiene templates, visual-cliche lists, rubric acceptance, and DSG image checks | Docs + templates |
 | [cfg-guard](https://github.com/secwork-hub/cfg-guard) | Guard config edits with `flock` + content-hash precondition and a Linux `inotify` witness | `pip install cfg-guard` |
