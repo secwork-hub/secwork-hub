@@ -11,7 +11,7 @@ No hosted wrapper gimmicks, no unverified claims. Every tool below runs locally,
 | [opendaw-mcp](https://github.com/secwork-hub/opendaw-mcp) | 531 MCP tools for controlling openDAW with AI agents | `pip install opendaw-mcp` |
 | [openindex-mcp](https://github.com/secwork-hub/openindex-mcp) | Local Shodan-style SQLite FTS5 banner index & 11 MCP tools (CT, DoH, InternetDB, keyless Shodan facets) | Python 3.10+ stdlib only (0 deps) |
 | [web-check-mcp](https://github.com/secwork-hub/web-check-mcp) | Agent wrapper for [Lissy93/web-check](https://github.com/Lissy93/web-check) — 31 OSINT checks as 10 MCP tools + CLI | `pip install web-check-mcp` (0 deps) |
-| [deep-research-lane](https://github.com/secwork-hub/deep-research-lane) | Self-hosted agentic deep-research loop + MCP server (`deep_research`, `deep_research_health`) with SSRF gate, prompt-injection fence, and per-claim provenance | Python stdlib + optional `curl_cffi` / `mcp` |
+| [deep-research-lane](https://github.com/secwork-hub/deep-research-lane) | Self-hosted agentic deep-research loop + MCP server (`v0.2.0`: `deep_research`, `deep_research_health`, `check_url_ssrf`, `audit_provenance`) with 3-layer SSRF gate (`--check-url`), nonce prompt-injection fence, and per-claim provenance auditor (`--audit-markdown`) | `pip install .` (0 core deps; optional `curl_cffi` / `mcp`) |
 | [ard-kit](https://github.com/secwork-hub/ard-kit) | Local Agentic Resource Discovery (ARD) catalog builder, CLI, and stdio MCP server (search, inspect, trust verdict) | Python 3.10+ stdlib only (0 deps) |
 
 ## Agent & Engineering Kits
